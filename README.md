@@ -1,5 +1,7 @@
 # Retail Sales Intelligence Pipeline
 
+![Sales Dashboard Preview](dashboard_preview.png)
+
 A modular data engineering pipeline that processes 400k+ rows of retail data.
 
 ## Overview
